@@ -1,0 +1,364 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  background: #f5f5f5;
+}
+
+.login-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.login-card {
+  width: 420px;
+  padding: 40px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.15);
+}
+
+.login-card h1 {
+  text-align: center;
+  font-size: 24px;
+  margin-bottom: 8px;
+  color: #1a1a2e;
+}
+
+.login-card p {
+  text-align: center;
+  color: #8c8c8c;
+  margin-bottom: 32px;
+  font-size: 14px;
+}
+
+.stat-card {
+  border-radius: 8px;
+  transition: all 0.3s;
+}
+
+.stat-card:hover {
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transform: translateY(-2px);
+}
+
+.page-header {
+  margin-bottom: 24px;
+}
+
+.filter-bar {
+  margin-bottom: 16px;
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.table-operations {
+  margin-bottom: 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.staff-desk-wrapper {
+  min-height: calc(100vh - 64px);
+  display: flex;
+  flex-direction: column;
+  background: #f0f2f5;
+}
+
+.staff-topbar {
+  background: #fff;
+  border-bottom: 1px solid #f0f0f0;
+  padding: 0 16px;
+}
+.staff-topbar-inner {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 8px 0;
+  flex-wrap: wrap;
+}
+
+.staff-main-content {
+  flex: 1;
+  display: flex;
+  gap: 16px;
+  padding: 16px;
+  overflow: auto;
+}
+.staff-left-panel {
+  width: 420px;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-width: 0;
+}
+.staff-right-panel {
+  flex: 1;
+  min-width: 0;
+  overflow: auto;
+}
+
+.staff-op-card .ant-card-body {
+  padding: 16px;
+}
+
+.staff-scan-area {
+  margin-bottom: 12px;
+}
+.staff-scan-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.staff-steps-area {
+  margin-bottom: 12px;
+  padding: 12px;
+  background: #fafafa;
+  border-radius: 8px;
+}
+
+.staff-action-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px solid #f0f0f0;
+}
+
+.staff-device-list-card .ant-card-body {
+  padding: 8px 12px;
+  max-height: 220px;
+  overflow: auto;
+}
+
+.staff-idle-state {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 400px;
+}
+
+.staff-order-card .ant-card-body {
+  padding: 16px;
+}
+
+.staff-fee-breakdown {
+  margin-top: 16px;
+  padding: 12px;
+  background: #fafafa;
+  border-radius: 8px;
+}
+.staff-fee-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 4px 0;
+  font-size: 13px;
+}
+
+.staff-bottom-bar {
+  background: #fff;
+  border-top: 1px solid #f0f0f0;
+  padding: 16px 0;
+}
+
+@media (max-width: 1024px) {
+  .staff-main-content {
+    flex-direction: column;
+  }
+  .staff-left-panel {
+    width: 100%;
+  }
+  .staff-topbar-inner {
+    gap: 8px;
+    font-size: 12px;
+  }
+  .staff-topbar-inner .ant-statistic {
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 768px) {
+  .staff-main-content {
+    padding: 8px;
+    gap: 8px;
+  }
+  .staff-topbar-inner {
+    justify-content: space-between;
+  }
+  .staff-topbar-inner .ant-statistic-content {
+    font-size: 16px !important;
+  }
+  .staff-topbar-inner .ant-divider-vertical {
+    display: none;
+  }
+  .staff-topbar-inner .ant-statistic {
+    flex: 1;
+    text-align: center;
+  }
+  .staff-topbar-inner .ant-statistic-title {
+    font-size: 11px;
+  }
+  .staff-scan-actions {
+    flex-direction: column;
+  }
+  .staff-idle-state {
+    min-height: 250px;
+  }
+}
+
+.operation-desk {
+  display: flex;
+  height: calc(100vh - 64px);
+  gap: 16px;
+  padding: 16px;
+}
+.operation-left {
+  width: 360px;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.operation-center {
+  flex: 1;
+  min-width: 0;
+}
+.operation-right {
+  width: 280px;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.rental-page {
+  min-height: 100vh;
+  background: linear-gradient(180deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+  padding-bottom: 40px;
+}
+
+.rental-header {
+  padding: 40px 20px 30px;
+  text-align: center;
+  color: #fff;
+}
+
+.rental-header .museum-name {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.rental-header .museum-desc {
+  font-size: 14px;
+  opacity: 0.8;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.rental-notice {
+  margin: 0 20px 16px;
+  padding: 12px 16px;
+  background: rgba(255, 77, 79, 0.15);
+  border: 1px solid rgba(255, 77, 79, 0.3);
+  border-radius: 8px;
+  color: #ffccc7;
+  font-size: 13px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.rental-content {
+  margin: 0 20px;
+  background: #fff;
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+.rental-device-card {
+  padding: 20px;
+  text-align: center;
+}
+
+.rental-device-card .device-icon {
+  font-size: 64px;
+  margin-bottom: 12px;
+}
+
+.rental-device-card h3 {
+  font-size: 18px;
+  margin-bottom: 4px;
+}
+
+.rental-device-card .features {
+  color: #8c8c8c;
+  font-size: 13px;
+  margin-bottom: 16px;
+}
+
+.rental-price-section {
+  background: #f0f5ff;
+  margin: 0 16px;
+  border-radius: 12px;
+  padding: 16px;
+}
+
+.rental-controls {
+  padding: 20px;
+}
+
+.rental-summary {
+  padding: 16px 20px;
+  background: #fffbe6;
+  border-top: 1px solid #ffe58f;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.payment-page {
+  min-height: 100vh;
+  background: #f5f5f5;
+  display: flex;
+  flex-direction: column;
+}
+
+.payment-content {
+  flex: 1;
+  max-width: 480px;
+  margin: 0 auto;
+  width: 100%;
+  padding: 20px;
+}
+
+.museum-card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 16px;
+}
+
+.museum-card {
+  border-radius: 12px;
+  overflow: hidden;
+  transition: all 0.3s;
+}
+
+.museum-card:hover {
+  box-shadow: 0 8px 24px rgba(0,0,0,0.12);
+  transform: translateY(-4px);
+}
